@@ -9,7 +9,7 @@ A repository tells chuggy how to run its work in files directly under
 `.chug/configurations/`. Each file declares one configuration under a name,
 and a ticket names the configuration that runs it where the project offers
 more than one. chuggy publishes every key it reads as a JSON Schema at
-<https://chuggy.vteng.io/api/v1/configuration-schema>; an editor that reads a
+<https://app.chug.gy/api/v1/configuration-schema>; an editor that reads a
 schema can offer the shape as you type.
 
 A version 2 configuration is a catalog:
