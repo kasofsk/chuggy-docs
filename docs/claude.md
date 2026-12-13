@@ -6,7 +6,7 @@ description: Add chuggy's tools to Claude's apps as a custom connector, sign in 
 # Connect chuggy to Claude
 
 chuggy serves its tools to Claude's apps (web, Desktop and mobile) from
-`https://mcp.vteng.io/mcp`. Claude calls them acting as you, in the projects
+`https://mcp.chug.gy/mcp`. Claude calls them acting as you, in the projects
 you belong to.
 
 ## Adding it
@@ -15,7 +15,7 @@ Add chuggy as a custom connector, following Anthropic's
 [Add a connector that isn't in the directory](https://claude.com/docs/connectors/custom/add-unlisted.md)
 for your plan. Give it:
 
-- the server URL `https://mcp.vteng.io/mcp`;
+- the server URL `https://mcp.chug.gy/mcp`;
 - under **OAuth client**, **Use your own OAuth client**, with client ID `chuggy-claude` and no client secret.
 
 On a Team or Enterprise plan, an owner adds the connector for the

@@ -37,7 +37,7 @@ workload's own `image` replaces it for that workload:
 The outer `version` is the file's and the inner one the configuration's. The
 fragment leaves out the work, the plans and the defaults a whole configuration
 has. chuggy publishes every key it reads as a JSON Schema at
-<https://chuggy.vteng.io/api/v1/configuration-schema>.
+<https://app.chug.gy/api/v1/configuration-schema>.
 
 An image is named by tag or by digest, as `ghcr.io/acme/shop-ci@sha256:...`.
 
